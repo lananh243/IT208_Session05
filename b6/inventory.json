@@ -1,0 +1,32 @@
+[
+    {
+        "product_id": 1,
+        "name": "Cam",
+        "quantity": 4,
+        "price": 120
+    },
+    {
+        "product_id": 2,
+        "name": "Xoai",
+        "quantity": 7,
+        "price": 140
+    },
+    {
+        "product_id": 3,
+        "name": "Mit",
+        "quantity": 8,
+        "price": 100
+    },
+    {
+        "product_id": 4,
+        "name": "Nho",
+        "quantity": 10,
+        "price": 90
+    },
+    {
+        "id": 5,
+        "name": "Hong Xiem",
+        "quantity": 13,
+        "price": 180
+    }
+]
